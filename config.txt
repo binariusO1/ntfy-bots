@@ -1,7 +1,0 @@
-# ntfy
-NTFY_TOPIC=megatron-market-notify
-NTFY_SERVER=https://ntfy.sh
-
-CHECK_INTERVAL=1800  # 30 minut
-
-STOCKS=AAPL,MSFT,TSLA,NOKIA,GOOGL
